@@ -11,8 +11,8 @@ This page will accommodate the new adapter design, to support banner (display) t
 - Find what's common between video and banner request and reuse data when building object
 
 ### function specific 
-- `isBidRequestValid` - does is need to be changed? is there a different validation for banners?
-- `build request` - what's needed for a banner request compared to video
+- `isBidRequestValid` - does is need to be changed for multiple bids? is there a different validation for banners?
+- `build request` - what's needed for a banner request compared to video?
 
 ## Phase 2
 - Create a test object and test endpoint
