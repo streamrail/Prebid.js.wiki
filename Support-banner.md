@@ -4,7 +4,7 @@
 
 ## Phase 1
 ### General structure change
-- [ ] Add banner type to supported media type
+- [x] Add banner type to supported media type in spec
 - [ ] Update endpoint to the new hb-multi
 - [ ] Create the new imp object to send
 - [ ] Change GET request to POST (and verify old behavior is not affected or destroyed)
