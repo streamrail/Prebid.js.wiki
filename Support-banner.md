@@ -1,6 +1,6 @@
-This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
+# This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
 
-# Things to consider
+
 
 ## Phase 1
 ### General structure change
