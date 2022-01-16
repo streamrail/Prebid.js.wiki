@@ -1,6 +1,8 @@
 This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
 
-# General structure
+# Things to consider
+
+## General structure
 - add banner type to supported media type
 - update endpoint to new hb-multi
 - create the new imp object to send
