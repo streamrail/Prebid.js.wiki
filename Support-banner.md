@@ -7,7 +7,7 @@
 - [ ] Add banner type to supported media type
 - [ ] Update endpoint to the new hb-multi
 - [ ] Create the new imp object to send
-- [ ] Change GET request to POST (and verify old behavior is not affected and destroyed)
+- [ ] Change GET request to POST (and verify old behavior is not affected or destroyed)
 - [ ] Find what's common between video and banner request and reuse data when building object
 
 ### function specific 
