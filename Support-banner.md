@@ -4,7 +4,7 @@ This page will accommodate the new adapter design, to support banner (display) t
 
 ## Phase 1
 ### General structure change
-- Add banner type to supported media type
+- []Add banner type to supported media type
 - Update endpoint to the new hb-multi
 - Create the new imp object to send
 - Change GET request to POST (and verify old behavior is not affected and destroyed)
