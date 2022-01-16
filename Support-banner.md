@@ -12,7 +12,7 @@ This page will accommodate the new adapter design, to support banner (display) t
 
 ### function specific 
 - [ ] `isBidRequestValid` - changed to support multiple bids
-- [ ] `isBidRequestValid` - check if a different validation is needed
+- [ ] `isBidRequestValid` - check if a different validation is needed compared to video
 - [ ] `buildRequests` - check if a banner is built differently from video
 
 ## Phase 2
