@@ -1,4 +1,5 @@
 ## This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
+Changes are based on the prebid docs at: [prebid docs](https://docs.prebid.org/dev-docs/bidder-adaptor.html)
 
 
 
