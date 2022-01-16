@@ -2,8 +2,8 @@ This page will accommodate the new adapter design, to support banner (display) t
 
 # Things to consider
 
-## phase 1
-### General structure
+## Phase 1
+### General structure change
 - Add banner type to supported media type
 - Update endpoint to the new hb-multi
 - Create the new imp object to send
@@ -14,7 +14,7 @@ This page will accommodate the new adapter design, to support banner (display) t
 - `isBidRequestValid` - does is need to be changed? is there a different validation for banners?
 - `build request` - what's needed for a banner request compared to video
 
-### phase 2
+## Phase 2
 - Create a test object and test endpoint
 
 
