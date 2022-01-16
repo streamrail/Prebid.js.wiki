@@ -1,4 +1,4 @@
-# This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
+## This page will accommodate the new adapter design, to support banner (display) type media, in our adapter
 
 
 
