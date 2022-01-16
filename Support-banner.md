@@ -15,6 +15,6 @@ This page will accommodate the new adapter design, to support banner (display) t
 - `build request` - what's needed for a banner request compared to video?
 
 ## Phase 2
-- Create a test object and test endpoint
+- [ ] Create a test object for the test endpoint
 
 
