@@ -4,13 +4,13 @@ Changes are based on the prebid docs at: [prebid docs](https://docs.prebid.org/d
 Current design takes the original GET request parameters, along with a new `imp` parameter (detailed below), and combines them into a single POST request with the following structure:
 ```javascript
 {
-   //_original GET parameters_
+   //original GET parameters
    "params":  {   
                wrapper_type:
                wrapper_vendor:
                     ...
             }
-   _array of all adUnits basic data_ 
+   //array of all adUnits basic data
    "imp":     {  
                id:
                h:
