@@ -30,9 +30,9 @@ Original Get request parameters:
     adapter_version:
     auction_start: 
     ad_unit_code: 
-    tmax:,
-    width:,
-    height:,
+    tmax:
+    width:
+    height:
     publisher_id:
     floor_price: 
     ua: 
@@ -44,23 +44,27 @@ Original Get request parameters:
     site_domain:
     dnt:
     device_type:
-userIds,
-site_metadata,
-user_metadata,
-playback_method,placement,pos,
-min_duration,
-max_duration,
-skip,
-linearity,
-placement_id,
-cs_method,
-us_privacy,
-gdpr,
-gdpr_consent,
-ifa,
-schain,
-referrer,
-page_url
+userIds:
+site_metadata:
+user_metadata:
+playback_method:
+placement:
+pos:
+min_duration:
+max_duration:
+skip:
+linearity:
+placement_id:
+cs_method:
+us_privacy:
+gdpr:
+gdpr_consent:
+ifa:
+schain:
+referrer:
+page_url:
+}
+```
 
 
 
