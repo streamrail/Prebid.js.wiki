@@ -21,7 +21,7 @@ Current design takes the original GET request parameters, along with a new `imp`
 }
 ```
 
-Original Get request parameters:
+Original GET request parameters:
 ```yaml
 { 
     wrapper_type: 
@@ -65,6 +65,18 @@ Original Get request parameters:
     page_url:
 }
 ```
+
+New imp parameter structure (per AdUnit):
+```yaml
+{
+   id: // id - required 
+   h: // height - optional
+   w: // width - optional
+   fp:
+   mt:
+}
+```
+
 
 
 
