@@ -72,8 +72,8 @@ New imp parameter structure (per AdUnit):
    id: // id - required 
    h: // height - optional
    w: // width - optional
-   fp:
-   mt:
+   fp: // floor price - optional
+   mt: // media type - required 
 }
 ```
 
