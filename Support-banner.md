@@ -4,7 +4,7 @@ Changes are based on the prebid docs at: [prebid docs](https://docs.prebid.org/d
 Current design takes the original GET request parameters, along with a new `imp` parameter (detailed below), and combines them into a single POST request with the following structure:
 ```yaml
 {
-   // original GET parameters
+   // original GET parameters, including the data of the first adUnit
    "params":  {   
                wrapper_type:
                wrapper_vendor:
@@ -12,10 +12,13 @@ Current design takes the original GET request parameters, along with a new `imp`
             }
    
    // array of all adUnits basic data
-   "imp":     {  
+   "imp":     [{  
                id:
                h:
                w: 
+                    ...
+            }
+            {
                     ...
             }
 }
