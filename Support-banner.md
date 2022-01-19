@@ -2,7 +2,7 @@
 Changes are based on the prebid docs at: [prebid docs](https://docs.prebid.org/dev-docs/bidder-adaptor.html)
 
 Current design takes the original GET request parameters, along with a new `imp` parameter (detailed below), and combines them into a single POST request with the following structure:
-{
+```{
    _original GET parameters_
    params:  { 
                wrapper_type:
@@ -16,7 +16,7 @@ Current design takes the original GET request parameters, along with a new `imp`
                w: 
                     ...
             }
-}
+}```
                
 
 ## Phase 1
