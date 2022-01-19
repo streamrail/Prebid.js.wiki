@@ -3,20 +3,21 @@ Changes are based on the prebid docs at: [prebid docs](https://docs.prebid.org/d
 
 
 
+
 ## Phase 1
 ### General structure change
 - [x] Add banner type to supported media type in spec
 - [x] Update endpoint to the new hb-multi
-- [ ] Create the new imp object to send
-- [ ] Change GET request to POST (and verify old behavior is not affected or destroyed)
+- [x] Create the new imp object to send
+- [x] Change GET request to POST (and verify old behavior is not affected or destroyed)
 - [ ] Find what's common between video and banner request and reuse data when building object
-- [ ] Call endpoint only once for all adUnits, and not per-request as it is now (adapter was built for a single video request)
+- [x] Call endpoint only once for all adUnits, and not per-request as it is now (adapter was built for a single video request)
 
 ### function specific 
-- [ ] `isBidRequestValid` - changed to support multiple bids
-- [ ] `isBidRequestValid` - check if a different validation is needed compared to video
+- [x] `isBidRequestValid` - changed to support multiple bids
+- [x] `isBidRequestValid` - check if a different validation is needed compared to video
 - [ ] `buildRequests` - check if a banner is built differently from video
-- [ ] `buildRequests` - build an alternative for `buildVideoRequest` to receive and handle multiple adUnits, and return combined requests object
+- [x] `buildRequests` - build an alternative for `buildVideoRequest` to receive and handle multiple adUnits, and return combined requests object
 
 ## Phase 2
 - [ ] Create a test object for the test endpoint
