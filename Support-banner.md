@@ -21,6 +21,49 @@ Current design takes the original GET request parameters, along with a new `imp`
 }
 ```
 
+Original Get request parameters:
+```yaml
+{ 
+    wrapper_type: 
+    wrapper_vendor: 
+    wrapper_version: 
+    adapter_version:
+    auction_start: 
+    ad_unit_code: 
+    tmax:,
+    width:,
+    height:,
+    publisher_id:
+    floor_price: 
+    ua: 
+    bid_id: 
+    bidder_request_id: 
+    transaction_id:
+    session_id:
+    publisher_name: 
+    site_domain:
+    dnt:
+    device_type:
+userIds,
+site_metadata,
+user_metadata,
+playback_method,placement,pos,
+min_duration,
+max_duration,
+skip,
+linearity,
+placement_id,
+cs_method,
+us_privacy,
+gdpr,
+gdpr_consent,
+ifa,
+schain,
+referrer,
+page_url
+
+
+
 ## Phase 1
 ### General structure change
 - [x] Add banner type to supported media type in spec
