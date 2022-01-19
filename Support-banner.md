@@ -5,11 +5,11 @@ Current design takes the original GET request parameters, along with a new `imp`
 ```yaml
 {
    // original GET parameters, including the data of the first adUnit
-   "params":  {   
+   "params": {   
                wrapper_type:
                wrapper_vendor:
                     ...
-            }
+             }
    
    // array of all adUnits basic data
    "imp":     [{  
