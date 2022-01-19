@@ -5,13 +5,13 @@ Current design takes the original GET request parameters, along with a new `imp`
 ```javascript
 {
    _original GET parameters_\
-   params:  {   
+   "params":  {   
                wrapper_type:
                wrapper_vendor:
                     ...
             }
    _array of all adUnits basic data_ 
-   imp:     {  
+   "imp":     {  
                id:
                h:
                w: 
